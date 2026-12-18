@@ -1,8 +1,12 @@
-# Tycoon Realms: Dealer — distribuição
+# Tycoon Realms: Dealer
 
-Este repositório hospeda os builds do jogo **Tycoon Realms: Dealer** na aba **Releases**.
+**Como instalar (Alpha):**
 
-- Para instalar, baixe o `.zip` da release mais recente, extraia e execute o launcher.
-- O launcher baixa as atualizações seguintes automaticamente (apenas os arquivos alterados).
+1. Baixe o launcher: [TycoonRealms-Launcher.zip](https://github.com/djotabr/tycoonrealms-jogo/releases/latest/download/TycoonRealms-Launcher.zip) (≈0,5 MB).
+2. Extraia a pasta `TycoonRealms` onde quiser e abra `realms_launcher.exe`.
+3. Clique em **Atualizar**: o launcher baixa o jogo (≈730 MB) e depois só o que mudar em cada nova versão.
+4. Clique em **JOGAR**.
+
+Alternativa offline: o pacote completo `TycoonRealms-Dealer-Alpha-*.zip` na aba Releases.
 
 O código-fonte não fica neste repositório.
